@@ -2,4 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://gongdeok-hyperpublic-note.hwagok-karaoke-insider.xyz/sitemap.xml
+
 Sitemap: https://gongdeok-hyperpublic-note.hwagok-karaoke-insider.xyz/sitemap-pages.xml
